@@ -110,6 +110,63 @@ def base_card(filename, title, desc1, desc2, pills, interaction_svg):
 </svg>
 ''')
 
+# TIGE — featured full-width card with animated 3-frame temporal inheritance filmstrip
+def featured_card(filename, title, badge, desc1, desc2, pills, interaction_svg):
+    pill_svg = []
+    px = 24
+    for label in pills:
+        pw = max(48, len(label) * 7.0 + 18)
+        pill_svg.append(
+            f'<rect x="{px:.0f}" y="114" width="{pw:.0f}" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/>'
+            f'<text x="{px + pw/2:.1f}" y="129" text-anchor="middle" font-family="{MONO}" font-size="10.2" fill="#94a3b8">{label}</text>'
+        )
+        px += pw + 8
+
+    write(filename, f'''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 156" width="920" height="156" role="img" aria-label="{title}">
+  <defs>
+    <filter id="gg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="pc"><rect width="920" height="156" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#pc)">
+    <rect width="920" height="156" fill="#0d1117"/>
+    <text x="24" y="38" font-family="{MONO}" font-size="16" font-weight="700" fill="#f8fafc">{title}</text>
+    <rect x="86" y="22" width="108" height="20" rx="10" fill="#1c1917" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="140" y="35.5" text-anchor="middle" font-family="{MONO}" font-size="9.5" fill="#fbbf24">{badge}</text>
+    <text x="894" y="38" text-anchor="end" font-family="{MONO}" font-size="16" fill="#64748b">→</text>
+    <text x="24" y="66" font-family="{MONO}" font-size="11.5" fill="#94a3b8">{desc1}</text>
+    <text x="24" y="85" font-family="{MONO}" font-size="11.5" fill="#94a3b8">{desc2}</text>
+    {"".join(pill_svg)}
+    {interaction_svg}
+    <rect x="0.75" y="0.75" width="918.5" height="154.5" rx="13.5" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  </g>
+</svg>
+''')
+
+featured_card("proj-tige.svg", "tige", "open source",
+              "local-first ai video &amp; frame-sequence engine built on temporal pixel inheritance.",
+              "my take on the nano banana 3 concept before launch — grounding dino + sam + sd inpaint.",
+              ["python", "pytorch", "ai-video", "sam", "diffusers", "react"],
+              f'''
+              <g transform="translate(658, 44)">
+                <rect x="0" y="0" width="66" height="58" rx="8" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+                <rect x="78" y="0" width="66" height="58" rx="8" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+                <rect x="156" y="0" width="66" height="58" rx="8" fill="#111827" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.2"/>
+                <text x="33" y="74" text-anchor="middle" font-family="{MONO}" font-size="9.5" fill="#64748b">f01</text>
+                <text x="111" y="74" text-anchor="middle" font-family="{MONO}" font-size="9.5" fill="#64748b">f02</text>
+                <text x="189" y="74" text-anchor="middle" font-family="{MONO}" font-size="9.5" fill="#fbbf24">f03</text>
+                <g filter="url(#gg)">
+                  <g>
+                    <animateTransform attributeName="transform" type="translate" values="33 30;111 30;189 30;111 30;33 30" keyTimes="0;0.25;0.5;0.75;1" dur="4.2s" repeatCount="indefinite"/>
+                    {mini_ghost(0.32)}
+                  </g>
+                </g>
+              </g>
+              ''')
+
 # SafeEcho — ghost peeking out from the right edge behind a pulsing radar dot
 base_card("proj-safeecho.svg", "safeecho",
           "ai-powered scam call &amp; deepfake guard",
