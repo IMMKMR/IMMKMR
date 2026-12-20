@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 156" width="920" height="156" role="img" aria-label="tige">
+  <defs>
+    <filter id="gg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="pc"><rect width="920" height="156" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#pc)">
+    <rect width="920" height="156" fill="#0d1117"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#f8fafc">tige</text>
+    <rect x="86" y="22" width="108" height="20" rx="10" fill="#1c1917" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="140" y="35.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#fbbf24">open source</text>
+    <text x="894" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="16" fill="#64748b">→</text>
+    <text x="24" y="66" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94a3b8">local-first ai video &amp; frame-sequence engine built on temporal pixel inheritance.</text>
+    <text x="24" y="85" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94a3b8">my take on the nano banana 3 concept before launch — grounding dino + sam + sd inpaint.</text>
+    <rect x="24" y="114" width="60" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="54.0" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">python</text><rect x="92" y="114" width="67" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="125.5" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">pytorch</text><rect x="167" y="114" width="74" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="204.0" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">ai-video</text><rect x="249" y="114" width="48" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="273.0" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">sam</text><rect x="305" y="114" width="81" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="345.5" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">diffusers</text><rect x="394" y="114" width="53" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="420.5" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">react</text>
+    <g transform="translate(658, 44)">
+      <rect x="0" y="0" width="66" height="58" rx="8" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+      <rect x="78" y="0" width="66" height="58" rx="8" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+      <rect x="156" y="0" width="66" height="58" rx="8" fill="#111827" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="33" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748b">f01</text>
+      <text x="111" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748b">f02</text>
+      <text x="189" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#fbbf24">f03</text>
+      <g filter="url(#gg)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="33 30;111 30;189 30;111 30;33 30" keyTimes="0;0.25;0.5;0.75;1" dur="4.2s" repeatCount="indefinite"/>
+          <path d="M -11.5 -3.8 C -11.5 -14.1, 11.5 -14.1, 11.5 -3.8 L 11.5 9.6 C 9.6 7.0, 7.4 7.0, 5.8 9.6 C 3.8 12.2, 1.6 12.2, 0.0 9.6 C -1.6 7.0, -3.8 7.0, -5.8 9.6 C -7.4 12.2, -9.6 12.2, -11.5 9.6 Z" fill="#fbbf24"/><ellipse cx="-4.0" cy="-3.7" rx="1.9" ry="2.3" fill="#fffbeb"/><ellipse cx="4.0" cy="-3.7" rx="1.9" ry="2.3" fill="#fffbeb"/>
+        </g>
+      </g>
+    </g>
+    <rect x="0.75" y="0.75" width="918.5" height="154.5" rx="13.5" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  </g>
+</svg>

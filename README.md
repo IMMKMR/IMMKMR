@@ -16,6 +16,10 @@
 ### projects
 
 <p>
+  <a href="https://github.com/IMMKMR/TIGE"><img alt="TIGE — Temporal Inheritance Generation Engine" src="./assets/proj-tige.svg" width="100%" /></a>
+</p>
+
+<p>
   <a href="https://github.com/IMMKMR/SafeEcho"><img alt="SafeEcho" src="./assets/proj-safeecho.svg" width="49%" /></a>&nbsp;<a href="https://www.figma.com/community/plugin/1560425177438535411"><img alt="FIG2HTML" src="./assets/proj-fig2html.svg" width="49%" /></a>
 </p>
 
