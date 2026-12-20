@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 156" width="450" height="156" role="img" aria-label="protect-your-mind">
+  <defs>
+    <filter id="gg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="pc"><rect width="450" height="156" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#pc)">
+    <rect width="450" height="156" fill="#0d1117"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#f8fafc">protect-your-mind</text>
+    <text x="424" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="16" fill="#64748b">→</text>
+    <text x="24" y="66" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="11.2" fill="#94a3b8">endless survival game deflecting stress</text>
+    <text x="24" y="84" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="11.2" fill="#94a3b8">and burnout around your rising core.</text>
+    <rect x="24" y="114" width="88" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="68.0" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">javascript</text><rect x="120" y="114" width="60" height="22" rx="11" fill="#111827" stroke="#263042" stroke-width="1"/><text x="150.0" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94a3b8">canvas</text>
+    
+          <g transform="translate(384, 112)">
+            <circle r="24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="32 120" stroke-linecap="round">
+              <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3.4s" repeatCount="indefinite"/>
+            </circle>
+            <g filter="url(#gg)">
+              <g>
+                <animateTransform attributeName="transform" type="translate" values="0 3;0 -4;0 3" dur="2.6s" repeatCount="indefinite"/>
+                <path d="M -12.2 -4.1 C -12.2 -15.0, 12.2 -15.0, 12.2 -4.1 L 12.2 10.2 C 10.2 7.5, 7.8 7.5, 6.1 10.2 C 4.1 12.9, 1.7 12.9, 0.0 10.2 C -1.7 7.5, -4.1 7.5, -6.1 10.2 C -7.8 12.9, -10.2 12.9, -12.2 10.2 Z" fill="#fbbf24"/><ellipse cx="-4.2" cy="-3.9" rx="2.0" ry="2.4" fill="#fffbeb"/><ellipse cx="4.2" cy="-3.9" rx="2.0" ry="2.4" fill="#fffbeb"/>
+              </g>
+            </g>
+          </g>
+          
+    <rect x="0.75" y="0.75" width="448.5" height="154.5" rx="13.5" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  </g>
+</svg>

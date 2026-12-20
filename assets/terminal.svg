@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 326" width="920" height="326" role="img" aria-label="Terminal Profile Card">
+  <defs>
+    <linearGradient id="miniGhost" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="60%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="miniAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="mglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="termClip"><rect width="920" height="326" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Fira Code', Menlo, Monaco, Consolas, monospace; font-size: 13.5px; }
+    .key { fill: #fbbf24; font-weight: 700; }
+    .dot { fill: #475569; }
+    .val { fill: #e2e8f0; }
+    .muted { fill: #94a3b8; }
+    .accent { fill: #38bdf8; }
+    .bob { animation: bob 3.4s ease-in-out infinite; }
+    .blink { animation: blink 6s infinite; transform-origin: 0 -11px; }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-9px); }
+    }
+    @keyframes blink {
+      0%, 46%, 50%, 100% { transform: scaleY(1); }
+      48% { transform: scaleY(0.12); }
+    }
+  </style>
+  <g clip-path="url(#termClip)">
+    <rect width="920" height="326" fill="#0d1117"/>
+    <rect width="920" height="38" fill="#111827"/>
+    <line x1="0" y1="38" x2="920" y2="38" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>
+    <circle cx="42" cy="19" r="5.5" fill="#ffbd2e"/>
+    <circle cx="62" cy="19" r="5.5" fill="#27c93f"/>
+    <text x="460" y="23" text-anchor="middle" class="mono muted" font-size="12">immkmr@mumbai — neofetch</text>
+
+    <g transform="translate(148, 174)">
+      <ellipse cx="0" cy="4" rx="82" ry="86" fill="url(#miniAura)"/>
+      <g class="bob">
+        <path d="M -36.7 -12.2 C -36.7 -44.9, 36.7 -44.9, 36.7 -12.2 L 36.7 30.6 C 30.6 22.4, 23.5 22.4, 18.4 30.6 C 12.2 38.8, 5.1 38.8, 0.0 30.6 C -5.1 22.4, -12.2 22.4, -18.4 30.6 C -23.5 38.8, -30.6 38.8, -36.7 30.6 Z" fill="url(#miniGhost)" filter="url(#mglow)"/>
+        <g class="blink"><ellipse cx="-12.8" cy="-11.7" rx="6.1" ry="7.3" fill="#fffbeb"/><ellipse cx="12.8" cy="-11.7" rx="6.1" ry="7.3" fill="#fffbeb"/></g>
+      </g>
+      <text x="0" y="76" text-anchor="middle" class="mono" font-size="11.5" fill="#fbbf24" letter-spacing="2">IMMKMR // IK</text>
+      <text x="0" y="95" text-anchor="middle" class="mono muted" font-size="10.5">Mumbai, India (IST)</text>
+    </g>
+
+    <line x1="286" y1="62" x2="286" y2="296" stroke="#1e293b" stroke-width="1"/>
+
+    <g transform="translate(316, 76)" class="mono">
+      <text y="0" font-size="14.5"><tspan fill="#fbbf24" font-weight="700">immanuel</tspan><tspan class="muted">@</tspan><tspan fill="#38bdf8" font-weight="700">github</tspan></text>
+      <text y="18" class="dot">───────────────────────────────────────────</text>
+      <text y="44"><tspan class="key">Role</tspan><tspan class="dot"> ............. </tspan><tspan class="val">Creative Tech Strategist @ Covana Media</tspan></text>
+      <text y="69"><tspan class="key">Focus</tspan><tspan class="dot"> ............ </tspan><tspan class="val">AI Engineering • 3D WebAR • Full-Stack</tspan></text>
+      <text y="94"><tspan class="key">Education</tspan><tspan class="dot"> ........ </tspan><tspan class="val">M.Sc. IT (AI), University of Mumbai</tspan></text>
+      <text y="119"><tspan class="key">Languages</tspan><tspan class="dot"> ........ </tspan><tspan class="val">Python, TypeScript, JS, PHP, SQL, Dart</tspan></text>
+      <text y="144"><tspan class="key">Web &amp; Backend</tspan><tspan class="dot"> .... </tspan><tspan class="val">React, Next.js 15, Express, PostgreSQL</tspan></text>
+      <text y="169"><tspan class="key">WebAR &amp; 3D</tspan><tspan class="dot"> ....... </tspan><tspan class="val">Three.js, MindAR, MediaPipe, Unity, Blender</tspan></text>
+      <text y="194"><tspan class="key">AI &amp; Voice</tspan><tspan class="dot"> ....... </tspan><tspan class="val">Gemini, HeyGen LiveAvatar, ElevenLabs, Ollama</tspan></text>
+      <text y="219"><tspan class="key">Live Plugin</tspan><tspan class="dot"> ...... </tspan><tspan class="accent">FIG2HTML – Email Edition (Figma Community)</tspan></text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="918.5" height="324.5" rx="13.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>

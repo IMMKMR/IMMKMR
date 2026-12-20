@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="36" viewBox="0 0 144 36" role="img" aria-label="FIG2HTML">
+  <rect x="0.75" y="0.75" width="142.5" height="34.5" rx="10" fill="#0d1117" stroke="#263042" stroke-width="1.2"/>
+  <circle cx="22" cy="18" r="4" fill="#fbbf24"/>
+  <text x="36" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#e2e8f0" letter-spacing="0.8">fig2html</text>
+  <text x="124" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#fbbf24">↗</text>
+</svg>

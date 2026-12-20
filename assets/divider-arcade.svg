@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Arcade Pellet Trail">
+  <defs>
+    <linearGradient id="gRun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <filter id="glowRun" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="rc"><rect width="920" height="56" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .run { animation: run 7.5s linear infinite; }
+    .hop { animation: hop 0.65s ease-in-out infinite; }
+    @keyframes run {
+      0%   { transform: translate(-40px, 28px); }
+      100% { transform: translate(960px, 28px); }
+    }
+    @keyframes hop {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-4px); }
+    }
+  </style>
+  <g clip-path="url(#rc)">
+    <rect width="920" height="56" fill="#0d1117"/>
+    <line x1="20" y1="28" x2="900" y2="28" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 9"/>
+    <circle cx="50" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="98" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="0.42s" repeatCount="indefinite"/></circle><circle cx="146" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="0.83s" repeatCount="indefinite"/></circle><circle cx="194" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="1.25s" repeatCount="indefinite"/></circle><circle cx="242" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="1.67s" repeatCount="indefinite"/></circle><circle cx="290" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="2.08s" repeatCount="indefinite"/></circle><circle cx="338" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="2.50s" repeatCount="indefinite"/></circle><circle cx="386" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="2.92s" repeatCount="indefinite"/></circle><circle cx="434" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="3.33s" repeatCount="indefinite"/></circle><circle cx="482" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="3.75s" repeatCount="indefinite"/></circle><circle cx="530" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="4.17s" repeatCount="indefinite"/></circle><circle cx="578" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="4.58s" repeatCount="indefinite"/></circle><circle cx="626" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="5.00s" repeatCount="indefinite"/></circle><circle cx="674" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="5.42s" repeatCount="indefinite"/></circle><circle cx="722" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="5.83s" repeatCount="indefinite"/></circle><circle cx="770" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="6.25s" repeatCount="indefinite"/></circle><circle cx="818" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="6.67s" repeatCount="indefinite"/></circle><circle cx="866" cy="28" r="2.8" fill="#fde047"><animate attributeName="opacity" values="0.75;0.75;0;0;0.75" keyTimes="0;0.1;0.11;0.9;1" dur="7.5s" begin="7.08s" repeatCount="indefinite"/></circle>
+    <g class="run">
+      <g class="hop">
+        <path d="M -15.1 -5.0 C -15.1 -18.5, 15.1 -18.5, 15.1 -5.0 L 15.1 12.6 C 12.6 9.2, 9.7 9.2, 7.6 12.6 C 5.0 16.0, 2.1 16.0, 0.0 12.6 C -2.1 9.2, -5.0 9.2, -7.6 12.6 C -9.7 16.0, -12.6 16.0, -15.1 12.6 Z" fill="url(#gRun)" filter="url(#glowRun)"/>
+        <ellipse cx="-5.2" cy="-4.8" rx="2.5" ry="3.0" fill="#fffbeb"/><ellipse cx="5.2" cy="-4.8" rx="2.5" ry="3.0" fill="#fffbeb"/>
+      </g>
+    </g>
+    <rect x="0.75" y="0.75" width="918.5" height="54.5" rx="11.5" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  </g>
+</svg>
