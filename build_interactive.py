@@ -215,7 +215,7 @@ base_card("proj-playables.svg", "live-playables",
           ''')
 
 # ---------------------------------------------------------------------------
-# 2. REAL ACTIVITY HEATMAP CARD (qwelpl style + floating ghost in stats row!)
+# 2. REAL ACTIVITY HEATMAP CARD (animated shimmer + 2 interacting golden ghosts!)
 # ---------------------------------------------------------------------------
 level_colors = {
     "NONE": "#161b22",
@@ -232,8 +232,17 @@ for wi, w in enumerate(weeks[-53:]):
     x = start_x + wi * (cell + gap)
     for di, d in enumerate(w["contributionDays"]):
         y = start_y + di * (cell + gap)
-        col = level_colors.get(d["contributionLevel"], "#161b22")
-        squares.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{col}"/>')
+        lvl = d["contributionLevel"]
+        col = level_colors.get(lvl, "#161b22")
+        if lvl in ("THIRD_QUARTILE", "FOURTH_QUARTILE"):
+            delay = (wi * 0.08 + di * 0.05) % 4.0
+            squares.append(
+                f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{col}">'
+                f'<animate attributeName="opacity" values="0.72;1;0.72" dur="3.4s" begin="{delay:.2f}s" repeatCount="indefinite"/>'
+                f'</rect>'
+            )
+        else:
+            squares.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{col}"/>')
 
 legend = []
 for li, lc in enumerate(["#161b22", "#451a03", "#92400e", "#d97706", "#fde047"]):
@@ -251,11 +260,6 @@ write("activity-heatmap.svg", f'''
   <style>
     .n {{ font-family: {MONO}; font-size: 26px; font-weight: 800; fill: #f8fafc; }}
     .l {{ font-family: {MONO}; font-size: 10.5px; fill: #64748b; }}
-    .hbob {{ animation: hbob 3.2s ease-in-out infinite; }}
-    @keyframes hbob {{
-      0%, 100% {{ transform: translate(480px, 46px); }}
-      50%      {{ transform: translate(480px, 38px); }}
-    }}
   </style>
   <g clip-path="url(#ah)">
     <rect width="920" height="248" fill="#0d1117"/>
@@ -264,8 +268,17 @@ write("activity-heatmap.svg", f'''
     <g transform="translate(216, 46)"><text class="n">{public_repos}</text><text y="18" class="l">public repos</text></g>
     <g transform="translate(362, 46)"><text class="n">{total_repos}</text><text y="18" class="l">total repos</text></g>
 
-    <!-- Golden ghost hanging out between stats columns -->
-    <g class="hbob" filter="url(#hg)">{mini_ghost(0.56)}</g>
+    <!-- Pair of glowing golden ghosts chatting/bouncing between stats columns -->
+    <g filter="url(#hg)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="468 48;476 38;468 48" dur="2.6s" repeatCount="indefinite"/>
+        {mini_ghost(0.46)}
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="516 40;508 50;516 40" dur="2.6s" repeatCount="indefinite"/>
+        {mini_ghost(0.40)}
+      </g>
+    </g>
 
     <g transform="translate(566, 46)"><text class="n">{stars}</text><text y="18" class="l">stars</text></g>
     <g transform="translate(712, 46)"><text class="n">{longest}d</text><text y="18" class="l">longest streak</text></g>
@@ -342,6 +355,14 @@ write("stats.svg", f'''
     <text x="394" y="122" text-anchor="middle" font-family="{MONO}" font-size="28" font-weight="800" fill="#f8fafc">A-</text>
 
     <line x1="490" y1="24" x2="490" y2="182" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Ghost buddy inspecting the rank ring -->
+    <g filter="url(#sg)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="468 156;468 138;468 156" dur="3.0s" repeatCount="indefinite"/>
+        {mini_ghost(0.32)}
+      </g>
+    </g>
 
     <!-- Right panel: real 12-month bar chart + hopping golden ghost! -->
     <text x="516" y="34" font-family="{MONO}" font-size="12" font-weight="700" fill="#f8fafc">contributions by month</text>
